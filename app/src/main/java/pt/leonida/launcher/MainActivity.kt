@@ -134,7 +134,7 @@ class MainActivity : Activity() {
             "Spotify" -> Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://open.spotify.com"))
             "Maps" -> Intent(Intent.ACTION_VIEW, android.net.Uri.parse("geo:0,0?q=Leonida"))
             "Definições" -> Intent(android.provider.Settings.ACTION_SETTINGS)
-            "Relógio" -> Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_APP_CLOCK)
+            "Relógio" -> Intent("android.intent.action.SHOW_ALARMS")
             else -> Intent(Intent.ACTION_VIEW, android.net.Uri.parse("https://weather.com"))
         }
         try { startActivity(intent) } catch (_: Exception) {
