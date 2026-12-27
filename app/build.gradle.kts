@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.leonida.gta6launcher"
+    namespace = "pt.leonida.launcher"
     compileSdk = 35
 
     defaultConfig {
-        applicationId = "com.leonida.gta6launcher"
+        applicationId = "pt.leonida.launcher"
         minSdk = 24
         targetSdk = 35
         versionCode = 1
