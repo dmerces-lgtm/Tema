@@ -1,5 +1,5 @@
-
-name: Build Leonida GTA VI Launcher APK
+- name: Compilar APK
+  run: gradle :app:assembleDebug --info --stacktrace
 
 on:
   workflow_dispatch:
